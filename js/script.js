@@ -1,222 +1,213 @@
 const tecnicasData = [
     {
-        id: "observacion",
+        id: "entrevistas-semiestructuradas",
         numero: "Técnica 01",
-        titulo: "Observación Participante",
-        enfoque: "Investigación Cualitativa",
+        titulo: "Entrevistas Semiestructuradas",
+        enfoque: "Guía Temática Flexible",
         concepto:
-            "Es una técnica de recolección de información que implica la inmersión del investigador en el entorno natural del grupo o comunidad estudiada. El investigador interactúa con los sujetos en sus actividades cotidianas a lo largo del tiempo, registrando detalladamente en cuadernos o diarios de campo tanto las acciones como las interpretaciones locales de la realidad.",
-        rol: "Observador implicado en el entorno natural de los participantes.",
-        aporte: "Accede a lo que las personas hacen en situaciones reales, más allá de lo que dicen hacer.",
-        cuidado: "Distinguir entre el registro descriptivo de los hechos y el juicio interpretativo.",
+            "Es una técnica conversacional e interactiva basada en una guía de preguntas o áreas temáticas predeterminadas, pero con flexibilidad suficiente para que el entrevistador pueda profundizar, repreguntar o alterar el orden según fluya el diálogo.",
+        caracteristicas: [
+            "Parte de una guía de preguntas o áreas temáticas predeterminadas.",
+            "Flexibilidad para profundizar, repreguntar o alterar el orden según el flujo del diálogo.",
+            "Equilibra ejes temáticos definidos con apertura conversacional."
+        ],
+        aplicabilidad:
+            "Se aplica cuando se requiere indagar sobre áreas temáticas previamente delimitadas manteniendo la libertad de repreguntar y profundizar según lo que surja en la conversación. En la normativa UPEL se integra en Investigación-Acción Participativa (IAP) y Estudios de Caso Cualitativos.",
         precursores: [
             {
-                iniciales: "BM",
-                nombre: "Bronislaw Malinowski",
-                periodo: "1922 • Islas Trobriand",
-                resumen: "Padre formal de la observación participante y de la etnografía moderna.",
+                iniciales: "RM",
+                nombre: "Robert K. Merton (1946)",
+                periodo: "1946",
+                resumen: "Introdujo las primeras bases del guion temático flexible (focused interview).",
                 contexto:
-                    "Convivió directamente durante períodos prolongados con los habitantes de las Islas Trobriand (Papúa Nueva Guinea), registrando su vida cotidiana desde el entorno real.",
-                obra: "Los argonautas del Pacífico Occidental (1922), donde sistematizó la convivencia prolongada con la comunidad estudiada.",
-                usoActual:
-                    "Estudios etnográficos, investigación en comunidades, observación en entornos educativos y análisis de dinámicas cotidianas."
-            },
-            {
-                iniciales: "EC",
-                nombre: "Escuela de Sociología de Chicago",
-                periodo: "Décadas de 1920 y 1930 • EE. UU.",
-                resumen: "Nels Anderson y Robert Park impulsaron su uso en entornos urbanos.",
-                contexto:
-                    "Aplicaron la observación participante en contextos urbanos para estudiar fenómenos sociales, subculturas y problemáticas comunitarias.",
-                obra: "Estudios urbanos de la Escuela de Chicago (como The Hobo de Nels Anderson, 1923).",
-                usoActual:
-                    "Investigación urbana, estudios comunitarios, análisis de espacios públicos y diagnóstico social."
-            }
-        ]
-    },
-    {
-        id: "entrevista",
-        numero: "Técnica 02",
-        titulo: "Entrevista en Profundidad (Semiestructurada / Dialógica)",
-        enfoque: "Investigación Cualitativa",
-        concepto:
-            "Es una técnica conversacional e interactiva mediante la cual un entrevistador busca comprender las perspectivas, vivencias, significados y construcciones teóricas que los informantes tienen sobre su vida o sobre un fenómeno específico. A diferencia del cuestionario cerrado, sigue un guion flexible donde se prioriza la palabra libre del sujeto.",
-        rol: "Facilitador de la escucha y el diálogo.",
-        aporte: "Profundiza en significados, motivaciones y experiencias individuales.",
-        cuidado: "Evitar preguntas inducidas o respuestas socialmente esperadas.",
-        precursores: [
-            {
-                iniciales: "BR",
-                nombre: "Charles Booth y Seebohm Rowntree",
-                periodo: "Siglo XIX y principios del XX • Reino Unido",
-                resumen: "Pioneros en entrevistas abiertas y detalladas sobre condiciones de vida.",
-                contexto:
-                    "Realizaron entrevistas abiertas para indagar sobre las condiciones de vida de la clase trabajadora en ciudades británicas.",
-                obra: "Life and Labour of the People in London (1889–1903).",
-                usoActual:
-                    "Estudios sociales, diagnósticos de condiciones de vida y evaluación de programas."
-            },
-            {
-                iniciales: "HB",
-                nombre: "Herbert Blumer (Interaccionismo Simbólico)",
-                periodo: "Décadas de 1930–1960",
-                resumen: "Estableció la importancia de estudiar los 'significados subjetivos'.",
-                contexto:
-                    "Destacó la necesidad de comprender cómo los individuos asignan significado a su mundo social mediante el diálogo cualitativo abierto.",
-                obra: "Symbolic Interactionism: Perspective and Method (1969).",
-                usoActual:
-                    "Investigación cualitativa sobre percepciones, significados, experiencias y relaciones sociales."
+                    "Sentó la transición entre la encuesta rígidamente estructurada y la conversación libre mediante una guía enfocada en temas relevantes.",
+                obra: "Focused Interview / Entrevista focalizada (1946).",
+                usoActual: "Guiones temáticos flexibles en entrevistas cualitativas y estudios de caso."
             },
             {
                 iniciales: "TB",
-                nombre: "Steven J. Taylor y Robert Bogdan",
+                nombre: "Steven J. Taylor y Robert Bogdan (1984)",
                 periodo: "1984",
-                resumen: "Sistematizaron las directrices de la entrevista en profundidad moderna.",
+                resumen: "Sistematizaron el diseño de guías flexibles orientadas a explorar la perspectiva del actor social.",
                 contexto:
-                    "Ordenaron criterios prácticos para realizar entrevistas abiertas y flexibles en ciencias sociales.",
+                    "Ordenaron pautas prácticas para conducir entrevistas cualitativas abiertas y flexibles respetando el sentido del informante.",
                 obra: "Introducción a los métodos cualitativos de investigación (1984).",
-                usoActual:
-                    "Trabajos de grado, investigación educativa, estudios sociales y levantamiento de testimonios."
+                usoActual: "Diseño de guías cualitativas en ciencias sociales, educación y estudios de campo."
             }
         ]
     },
     {
-        id: "grupo-focal",
-        numero: "Técnica 03",
-        titulo: "Grupos Focales (Focus Groups)",
-        enfoque: "Investigación Cualitativa",
+        id: "entrevistas-profundidad",
+        numero: "Técnica 02",
+        titulo: "Entrevistas en Profundidad",
+        enfoque: "Carácter Holístico, Íntimo y No Directivo",
         concepto:
-            "Es una técnica de recolección cualitativa donde un moderador reúne a un grupo pequeño de personas (generalmente entre 6 y 10) para discutir y profundizar en torno a un tema o estímulo específico. La clave de la técnica radica en la interacción grupal, pues los datos no surgen solo de las respuestas individuales, sino del debate, consenso o disenso entre los participantes.",
-        rol: "Moderador de la interacción grupal.",
-        aporte: "Revela normas sociales, acuerdos y debates entre pares.",
-        cuidado: "Evitar que una sola voz monopolice o condicione al grupo.",
+            "Consiste en reiterados encuentros cara a cara entre el investigador y los informantes, dirigidos hacia la comprensión de las perspectivas, experiencias o situaciones que tienen los informantes respecto a sus vidas o procesos. Es de carácter holístico, íntimo y no directivo.",
+        caracteristicas: [
+            "Reiterados encuentros cara a cara entre el investigador y los informantes.",
+            "Carácter holístico, íntimo y no directivo centrado en vidas o procesos.",
+            "Orienta la comprensión de perspectivas, experiencias y significados internos."
+        ],
+        aplicabilidad:
+            "Ideal para comprender en profundidad experiencias, trayectorias de vida, vivencias subjetivas y significados internos. Según el Manual UPEL (2016 / 2025), se privilegia en Estudios Etnográficos y Estudios Fenomenológicos.",
         precursores: [
             {
-                iniciales: "ML",
-                nombre: "Robert K. Merton y Paul Lazarsfeld",
-                periodo: "Década de 1940",
-                resumen: "Merton es reconocido como el 'padre del grupo focal' (Focused Interview).",
+                iniciales: "HB",
+                nombre: "Herbert Blumer (Interaccionismo Simbólico, 1937)",
+                periodo: "1937",
+                resumen: "Sustentó la necesidad epistemológica de acceder a los significados internos y subjetivos de los individuos.",
                 contexto:
-                    "Desarrollaron la Focused Interview durante la Segunda Guerra Mundial para evaluar las reacciones de grupos ante la propaganda bélica y programas de radio.",
-                obra: "The Focused Interview (Merton, Fiske y Kendall, 1956).",
-                usoActual:
-                    "Discusión grupal guiada (6 a 10 personas), validación de propuestas, análisis de percepciones compartidas y debate entre pares."
-            }
-        ]
-    },
-    {
-        id: "historia-vida",
-        numero: "Técnica 04",
-        titulo: "Historia de Vida y Métodos Biográficos",
-        enfoque: "Investigación Cualitativa",
-        concepto:
-            "Es una técnica cualitativa centrada en la recopilación sistemática de relatos orales y documentos personales (cartas, diarios, fotografías) de un individuo. Permite reconstruir no solo la trayectoria vital única de la persona, sino también los contextos sociohistóricos y culturales en los que transcurrió.",
-        rol: "Compilador y analista de relatos y documentos personales.",
-        aporte: "Reconstruye trayectorias vitales y contextos sociohistóricos y culturales.",
-        cuidado: "Contrastar relatos personales con fuentes y contextos documentales.",
-        precursores: [
-            {
-                iniciales: "TZ",
-                nombre: "William I. Thomas y Florian Znaniecki",
-                periodo: "1918–1920",
-                resumen: "Pioneros en el análisis exhaustivo de cartas, autobiografías y relatos personales.",
-                contexto:
-                    "Estudiaron trayectorias migratorias y sociales analizando cartas, relatos y documentos personales.",
-                obra: "El campesino polaco en Europa y en América (1918–1920).",
-                usoActual:
-                    "Estudios biográficos, trayectorias de vida, memoria histórica y documentos personales."
+                    "Planteó que la conducta social se construye a partir de los significados que las personas otorgan a los objetos, situaciones y relaciones.",
+                obra: "Interaccionismo Simbólico (1937).",
+                usoActual: "Estudios fenomenológicos, biográficos y análisis de significados subjetivos."
             },
             {
-                iniciales: "CS",
-                nombre: "Clifford Shaw",
-                periodo: "1930",
-                resumen: "Desarrolló la historia de vida aplicada a la criminología y sociología.",
+                iniciales: "JS",
+                nombre: "James P. Spradley (1979)",
+                periodo: "1979",
+                resumen: "Estableció la estructura etnográfica de la entrevista en profundidad.",
                 contexto:
-                    "Presentó la perspectiva del sujeto desde sus propias palabras para comprender su experiencia vital y social.",
-                obra: "The Jack-Roller (1930).",
-                usoActual:
-                    "Estudios narrativos, criminología social, trabajo social y relatos en primera persona."
+                    "Sistematizó cómo formular preguntas etnográficas para descubrir el sistema cultural y el lenguaje propio del informante.",
+                obra: "The Ethnographic Interview (1979).",
+                usoActual: "Investigación etnográfica y entrevistas cualitativas en campo."
             }
         ]
     },
     {
-        id: "encuesta",
-        numero: "Técnica 05",
-        titulo: "Encuesta por Cuestionario (Survey)",
-        enfoque: "Instrumento Estructurado / Apoyo en Investigación",
+        id: "observacion-participante",
+        numero: "Técnica 03",
+        titulo: "Observación Participante",
+        enfoque: "Inmersión Directa y Diario de Campo",
         concepto:
-            "Es una técnica predominantemente cuantitativa orientada a obtener información estandarizada de una muestra representativa de personas mediante preguntas estructuradas (cerradas o de escala), con el propósito de cuantificar, comparar y generalizar distribuciones de datos en una población.",
-        rol: "Diseñador del cuestionario y sistematizador de respuestas.",
-        aporte: "Obtiene información estandarizada para comparar y describir distribuciones.",
-        cuidado: "Redactar preguntas claras y evitar ambigüedades o sesgos de respuesta.",
+            "Técnica que involucra la inmersión directa del investigador en el entorno o comunidad estudiada. El investigador interactúa con los sujetos en su vida cotidiana a lo largo del tiempo, registrando de forma descriptiva los hechos y significados en un diario o cuaderno de campo.",
+        caracteristicas: [
+            "Inmersión directa del investigador en el entorno o comunidad estudiada.",
+            "Interacción con los sujetos en su vida cotidiana a lo largo del tiempo.",
+            "Registro descriptivo de hechos y significados en un diario o cuaderno de campo."
+        ],
+        aplicabilidad:
+            "Se utiliza cuando se requiere convivir e interactuar en el contexto cotidiano para registrar prácticas y significados en su entorno natural. En el Manual UPEL es central en Estudios Etnográficos y en Investigación-Acción Participativa (IAP).",
+        precursores: [
+            {
+                iniciales: "BM",
+                nombre: "Bronislaw Malinowski (1922)",
+                periodo: "1922",
+                resumen: "Padre fundador de la observación participante y de la etnografía moderna.",
+                contexto:
+                    "Convivió directamente en el campo para documentar la vida cotidiana y la cultura local desde adentro.",
+                obra: "Los argonautas del Pacífico Occidental (1922).",
+                usoActual: "Etnografía, estudios comunitarios y trabajo de campo prolongado."
+            },
+            {
+                iniciales: "EC",
+                nombre: "Escuela de Sociología de Chicago (Década de 1920)",
+                periodo: "Década de 1920",
+                resumen: "Nels Anderson y Robert Park aplicaron la técnica al estudio de fenómenos comunitarios y urbanos.",
+                contexto:
+                    "Impulsaron la observación directa en barrios, dinámicas urbanas y grupos sociales en su entorno real.",
+                obra: "Estudios urbanos y comunitarios de la Escuela de Chicago (década de 1920).",
+                usoActual: "Investigación comunitaria, urbana, educativa y organizacional."
+            }
+        ]
+    },
+    {
+        id: "observacion-no-participante",
+        numero: "Técnica 04",
+        titulo: "Observación No Participante",
+        enfoque: "Registro Externo y Neutral",
+        concepto:
+            "Técnica en la cual el investigador recolecta datos presenciando el fenómeno, conducta o interacción de interés de manera externa y neutral, sin involucrarse ni alterar la dinámica natural de los sujetos observados.",
+        caracteristicas: [
+            "Recolección de datos presenciando el fenómeno, conducta o interacción de forma externa y neutral.",
+            "El investigador no se involucra ni altera la dinámica natural de los sujetos.",
+            "Favorece el registro sistemático sin interferir en el escenario observado."
+        ],
+        aplicabilidad:
+            "Pertinente cuando se busca observar conductas, dinámicas o interacciones sin intervenir en ellas. Según el Manual UPEL, se emplea en Estudios de Caso Cualitativos en triangulación con entrevistas semiestructuradas y documentos.",
         precursores: [
             {
                 iniciales: "AQ",
-                nombre: "Adolphe Quetelet",
+                nombre: "Adolphe Quetelet y pioneros de la sociología empírica (S. XIX)",
                 periodo: "Siglo XIX",
-                resumen: "Uno de los padres de la estadística social y las primeras mediciones por encuestas.",
+                resumen: "Impulsaron el registro sistemático del comportamiento humano de forma externa.",
                 contexto:
-                    "Aplicó mediciones sistemáticas a poblaciones humanas para estudiar regularidades sociales.",
-                obra: "Sur l'homme et le développement de ses facultés (1835).",
-                usoActual:
-                    "Mediciones estructuradas, registros poblacionales y diagnósticos con preguntas cerradas o de escala."
+                    "Promovieron la observación metódica y el registro ordenado de fenómenos y conductas sociales.",
+                obra: "Sociología empírica y observación sistemática (Siglo XIX).",
+                usoActual: "Registro sistemático de conductas y dinámicas en contextos observables."
             },
             {
-                iniciales: "LG",
-                nombre: "Paul Lazarsfeld y George Gallup",
-                periodo: "Décadas de 1930 y 1940",
-                resumen: "Formalizaron el análisis en encuestas y el muestreo estadístico representativo.",
+                iniciales: "EW",
+                nombre: "Ebert Webb et al. (1966)",
+                periodo: "1966",
+                resumen: "Formalizaron las medidas no reactivas (Unobtrusive Measures), donde el observador no influye en la conducta de la población.",
                 contexto:
-                    "Lazarsfeld formalizó técnicas de análisis en encuestas sociológicas y Gallup perfeccionó el muestreo representativo en opinión pública.",
-                obra: "Estudios de opinión pública y análisis de encuestas sociales.",
-                usoActual:
-                    "Levantamiento de datos estandarizados, sondeos y complementos de diagnóstico."
+                    "Sistematizaron estrategias de observación y recolección que evitan sesgar o alterar la conducta natural de los participantes.",
+                obra: "Unobtrusive Measures (Ebert Webb et al., 1966).",
+                usoActual: "Observación externa neutral y estudios de caso cualitativos."
             }
         ]
     },
     {
-        id: "iap",
-        numero: "Técnica 06",
-        titulo: "Investigación-Acción Participativa (IAP) y Mapeos Sociales",
-        enfoque: "Investigación Cualitativa Participativa",
+        id: "grupos-focales",
+        numero: "Técnica 05",
+        titulo: "Grupos Focales (Focus Groups)",
+        enfoque: "Interacción y Sinergia Grupal",
         concepto:
-            "Son técnicas comunitarias e interactivas de recolección de datos donde los participantes pasan de ser objetos estudiados a 'co-investigadores'. A través de asambleas, cartografías sociales y talleres colectivos, se diagnostican las problemáticas locales al mismo tiempo que se diseñan soluciones transformadoras.",
-        rol: "Co-facilitador de procesos colectivos.",
-        aporte: "Facilita diagnóstico conjunto, memoria y representación espacial.",
-        cuidado: "Garantizar participación equitativa y registro fiel de acuerdos.",
+            "Es una técnica de recolección cualitativa donde un moderador reúne a un grupo pequeño de personas (habitualmente entre 6 y 12) para debatir sobre un tema específico. Su valor distintivo no reside solo en las respuestas individuales, sino en la interacción y sinergia grupal.",
+        caracteristicas: [
+            "Moderador que reúne a un grupo pequeño (habitualmente entre 6 y 12 personas).",
+            "Debate enfocado en un tema o estímulo específico.",
+            "El valor distintivo reside en la interacción y sinergia grupal, no solo en respuestas individuales."
+        ],
+        aplicabilidad:
+            "Adecuada para generar debate colectivo, contrastar puntos de vista y recoger la sinergia del grupo ante un tema o mensaje. En la normativa UPEL se integra en Investigación-Acción Participativa (IAP).",
         precursores: [
             {
-                iniciales: "KL",
-                nombre: "Kurt Lewin",
-                periodo: "1946",
-                resumen: "Acuñó el término Action Research (Investigación-Acción).",
+                iniciales: "ML",
+                nombre: "Robert K. Merton y Paul Lazarsfeld (1941–1946)",
+                periodo: "1941–1946",
+                resumen: "Merton acuñó e implementó la técnica en la Universidad de Columbia para evaluar las reacciones ante mensajes bélicos e institucionales.",
                 contexto:
-                    "Planteó unir el conocimiento con la acción social para generar cambios concretos en los grupos.",
-                obra: "Action Research and Minority Problems (1946).",
-                usoActual:
-                    "Procesos participativos, talleres colectivos y resolución práctica de problemáticas."
+                    "Desarrollaron sesiones grupales focalizadas en la Universidad de Columbia para analizar cómo respondían los participantes a mensajes bélicos e institucionales.",
+                obra: "Focused Interview / Estudios en la Universidad de Columbia (1941–1946).",
+                usoActual: "Debates grupales (6 a 12 personas), evaluación de mensajes y procesos participativos (IAP)."
+            }
+        ]
+    },
+    {
+        id: "testimonios-focalizados",
+        numero: "Técnica 06",
+        titulo: "Testimonios Focalizados",
+        enfoque: "Relato Acotado a un Evento o Período",
+        concepto:
+            "Variación del método biográfico o de los relatos orales orientada exclusivamente a captar la narración de un sujeto sobre un evento, experiencia o período sociohistórico determinado (ej. una vivencia comunitaria o un hito institucional específico), sin abarcar la totalidad de su historia de vida.",
+        caracteristicas: [
+            "Variación del método biográfico o de los relatos orales.",
+            "Centrada exclusivamente en la narración de un evento, experiencia o período sociohistórico determinado.",
+            "No abarca la totalidad de la historia de vida, sino un hito o vivencia específica."
+        ],
+        aplicabilidad:
+            "Muy útil para documentar vivencias comunitarias, hitos institucionales o experiencias en un período concreto. De acuerdo con el Manual UPEL (2016 / 2025), se privilegia en Estudios Fenomenológicos y relatos temáticos.",
+        precursores: [
+            {
+                iniciales: "TZ",
+                nombre: "William I. Thomas y Florian Znaniecki (1918–1920)",
+                periodo: "1918–1920",
+                resumen: "Introdujeron el uso riguroso de testimonios orales y documentos personales en El campesino polaco.",
+                contexto:
+                    "Analizaron cartas, relatos y documentos personales para comprender experiencias y procesos sociales concretos.",
+                obra: "El campesino polaco en Europa y en América (1918–1920).",
+                usoActual: "Testimonios orales, documentos personales y estudios fenomenológicos o biográficos."
             },
             {
-                iniciales: "PF",
-                nombre: "Paulo Freire",
-                periodo: "Décadas de 1960 y 1970",
-                resumen: "Aportó la 'investigación temática' y la prioridad a la palabra y voz popular.",
+                iniciales: "DB",
+                nombre: "Daniel Bertaux (1981)",
+                periodo: "1981",
+                resumen: "Impulsó el enfoque del 'relato de vida focalizado' o temático para el estudio de colectividades y profesiones.",
                 contexto:
-                    "Impulsó procesos educativos y comunitarios partiendo de la realidad y la palabra de los participantes.",
-                obra: "Pedagogía del oprimido (1970).",
-                usoActual:
-                    "Trabajo comunitario, asambleas, diálogos participativos y construcción colectiva."
-            },
-            {
-                iniciales: "FB",
-                nombre: "Orlando Fals Borda",
-                periodo: "Décadas de 1970 y 1980",
-                resumen: "Pionero en la consolidación metodológica de la IAP en Latinoamérica.",
-                contexto:
-                    "Consolidó la IAP junto a comunidades en Latinoamérica, integrando el saber local y la cartografía social.",
-                obra: "Conocimiento y poder popular (1985).",
-                usoActual:
-                    "Mapeos sociales, talleres comunitarios y diagnóstico participativo en territorios."
+                    "Propuso focalizar el relato biográfico en dimensiones o ámbitos específicos de la experiencia social y profesional.",
+                obra: "Biography and Society / Relato de vida focalizado (1981).",
+                usoActual: "Relatos focalizados sobre eventos, vivencias comunitarias o trayectorias acotadas."
             }
         ]
     }
@@ -240,7 +231,7 @@ navLinks.querySelectorAll("a").forEach(link => {
     });
 });
 
-// Referencias al DOM
+// Pestañas y Visor de Técnicas
 const tabsBar = document.getElementById("tabs-bar");
 const viewer = document.getElementById("technique-viewer");
 const authorModal = document.getElementById("author-modal");
@@ -264,6 +255,8 @@ function initTabs() {
 }
 
 function renderTechnique(tech) {
+    const caractHTML = tech.caracteristicas.map(item => `<li>${item}</li>`).join("");
+
     const precursorsHTML = tech.precursores
         .map(
             (author, idx) => `
@@ -285,26 +278,22 @@ function renderTechnique(tech) {
       <h3>${tech.titulo}</h3>
     </div>
 
-    <p class="tech-concept">${tech.concepto}</p>
+    <p class="tech-concept"><strong>Concepto:</strong> ${tech.concepto}</p>
 
     <div class="tech-pillars">
       <div class="pillar">
-        <h4>Rol del investigador</h4>
-        <p>${tech.rol}</p>
+        <h4>CARACTERÍSTICAS</h4>
+        <ul>${caractHTML}</ul>
       </div>
-      <div class="pillar">
-        <h4>Aporte distintivo</h4>
-        <p>${tech.aporte}</p>
-      </div>
-      <div class="pillar">
-        <h4>Cuidado metodológico</h4>
-        <p>${tech.cuidado}</p>
+      <div class="pillar accent">
+        <h4>APLICABILIDAD Y CRITERIO UPEL</h4>
+        <p>${tech.aplicabilidad}</p>
       </div>
     </div>
 
     <div class="precursors-header">
-      <h4>Precursores clave</h4>
-      <span>Toca un autor para ver cómo lo aplicó, su obra y dónde se usa</span>
+      <h4>PRECURSORES / REFERENTES CLAVE</h4>
+      <span>Toca un referente para ver su aporte y obra</span>
     </div>
     <div class="precursors-grid">
       ${precursorsHTML}
@@ -321,18 +310,6 @@ function renderTechnique(tech) {
     });
 }
 
-function openModal(modalEl) {
-    modalEl.classList.add("open");
-    modalEl.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-}
-
-function closeModal(modalEl) {
-    modalEl.classList.remove("open");
-    modalEl.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-}
-
 function openAuthorModal(author, techTitle) {
     document.getElementById("modal-avatar").textContent = author.iniciales;
     document.getElementById("modal-period").textContent = author.periodo;
@@ -342,16 +319,23 @@ function openAuthorModal(author, techTitle) {
     document.getElementById("modal-work").textContent = author.obra;
     document.getElementById("modal-usage").textContent = author.usoActual;
 
-    openModal(authorModal);
+    authorModal.classList.add("open");
+    authorModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
 }
 
-modalClose.addEventListener("click", () => closeModal(authorModal));
+function closeAuthorModal() {
+    authorModal.classList.remove("open");
+    authorModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+}
 
+modalClose.addEventListener("click", closeAuthorModal);
 authorModal.addEventListener("click", e => {
-    if (e.target === authorModal) closeModal(authorModal);
+    if (e.target === authorModal) closeAuthorModal();
 });
 
-// Filtro de recursos
+// Filtro de fuentes
 document.querySelectorAll(".filter-btn").forEach(btn => {
     btn.addEventListener("click", () => {
         document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
@@ -365,28 +349,54 @@ document.querySelectorAll(".filter-btn").forEach(btn => {
     });
 });
 
-// Modal de asesoría
-const consultModal = document.getElementById("consult-modal");
-const btnOpenConsult = document.getElementById("btn-open-consult");
-const consultClose = document.getElementById("consult-close");
-const consultForm = document.getElementById("consult-form");
-const consultFeedback = document.getElementById("consult-feedback");
+// Foro de Diálogo Crítico
+const initialComments = [
+    {
+        author: "Síntesis Metodológica",
+        topic: "Criterios Manual UPEL",
+        text: "Bajo el Manual UPEL (2016 / 2025), estas seis técnicas se articulan dentro de la Investigación de Campo cualitativa/interpretativa según el diseño: etnografía, fenomenología, IAP o estudio de caso."
+    },
+    {
+        author: "Nota sobre Relatos",
+        topic: "6. Testimonios Focalizados",
+        text: "El testimonio focalizado delimita el relato a un evento, vivencia comunitaria o hito institucional concreto, a diferencia de una historia de vida completa."
+    }
+];
 
-btnOpenConsult.addEventListener("click", () => openModal(consultModal));
-consultClose.addEventListener("click", () => closeModal(consultModal));
+const commentsFeed = document.getElementById("comments-feed");
+const commentForm = document.getElementById("comment-form");
 
-consultModal.addEventListener("click", e => {
-    if (e.target === consultModal) closeModal(consultModal);
-});
+function renderComments(list) {
+    commentsFeed.innerHTML = list
+        .map(
+            item => `
+      <div class="comment-item">
+        <div class="comment-top">
+          <strong>${item.author}</strong>
+          <span class="comment-badge">${item.topic}</span>
+        </div>
+        <p>${item.text}</p>
+      </div>
+    `
+        )
+        .join("");
+}
 
-consultForm.addEventListener("submit", e => {
+const storedComments = JSON.parse(localStorage.getItem("blog_cualitativo_upel_comentarios") || "null");
+const activeComments = storedComments || initialComments;
+renderComments(activeComments);
+
+commentForm.addEventListener("submit", e => {
     e.preventDefault();
-    consultFeedback.textContent = "¡Consulta enviada! Te responderemos pronto.";
-    setTimeout(() => {
-        consultForm.reset();
-        consultFeedback.textContent = "";
-        closeModal(consultModal);
-    }, 2000);
+    const author = document.getElementById("comment-author").value.trim();
+    const topic = document.getElementById("comment-topic").value;
+    const text = document.getElementById("comment-text").value.trim();
+    if (!author || !text) return;
+
+    activeComments.unshift({ author, topic, text });
+    localStorage.setItem("blog_cualitativo_upel_comentarios", JSON.stringify(activeComments));
+    renderComments(activeComments);
+    commentForm.reset();
 });
 
 initTabs();
