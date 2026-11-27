@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigación Cualitativa | Técnicas de Recolección</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="brand">
+                <span class="brand-dot"></span>
+                <span>INVESTIGACIÓN CUALITATIVA</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#tecnicas">Técnicas</a>
+                <a href="#comparativa">Comparativa</a>
+                <a href="#recursos">Recursos</a>
+                <a href="#asesoria" class="btn-nav">Asesoría</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Portada con identidad de flyer morado -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <span class="hero-eyebrow">TÉCNICAS DE RECOLECCIÓN DE INFORMACIÓN</span>
+            <h1>INVESTIGACIÓN <span>CUALITATIVA</span></h1>
+            <p class="hero-sub">
+                Una guía clara, visual e interactiva sobre las técnicas de recolección cualitativa, su rol en el trabajo
+                de campo y los precursores que sentaron sus bases.
+            </p>
+
+            <div class="hero-badges">
+                <span class="badge-pill">6 Técnicas de Recolección</span>
+                <span class="badge-pill">Precursores Interactivos</span>
+                <span class="badge-pill">Libros, Artículos y Videos</span>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#tecnicas" class="btn-light">EXPLORAR TÉCNICAS</a>
+                <a href="#comparativa" class="btn-outline">VER COMPARATIVA</a>
+            </div>
+        </div>
+
+        <!-- Borde rasgado inferior estilo flyer -->
+        <svg class="torn-edge torn-bottom" viewBox="0 0 1440 42" preserveAspectRatio="none" aria-hidden="true">
+            <path
+                d="M0,18 L60,8 L125,25 L195,6 L270,22 L345,10 L425,28 L505,9 L585,24 L670,7 L750,26 L835,11 L920,25 L1005,8 L1090,23 L1175,10 L1260,26 L1345,9 L1440,21 L1440,42 L0,42 Z">
+            </path>
+        </svg>
+    </section>
+
+    <!-- Sección Principal: Técnicas y Precursores -->
+    <main id="tecnicas" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">01 &bull; TÉCNICAS E INSTRUMENTOS</span>
+                <h2>TÉCNICAS DE RECOLECCIÓN CUALITATIVA</h2>
+                <p>Toca una técnica para revisar su concepto, el rol del investigador, los cuidados en campo y sus
+                    precursores.</p>
+            </div>
+
+            <!-- Pestañas deslizables en móvil -->
+            <div class="tabs-bar" id="tabs-bar" role="tablist"></div>
+
+            <!-- Visor de Técnica -->
+            <article class="technique-panel" id="technique-viewer"></article>
+        </div>
+    </main>
+
+    <!-- Cuadro Comparativo -->
+    <section id="comparativa" class="section section-purple">
+        <svg class="torn-edge torn-top" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true">
+            <path
+                d="M0,14 L80,24 L165,8 L250,22 L340,10 L430,25 L520,9 L610,23 L705,11 L800,24 L895,9 L990,22 L1085,11 L1180,25 L1275,9 L1365,21 L1440,12 L1440,0 L0,0 Z">
+            </path>
+        </svg>
+
+        <div class="container">
+            <div class="section-head light">
+                <span class="section-kicker">02 &bull; CRITERIOS DE ELECCIÓN</span>
+                <h2>COMPARATIVA SEGÚN EL OBJETIVO</h2>
+                <p>Contraste rápido entre el rol del investigador, qué aporta cada técnica y qué cuidar durante la
+                    aplicación.</p>
+            </div>
+
+            <div class="table-card">
+                <table class="comp-table">
+                    <thead>
+                        <tr>
+                            <th>Técnica</th>
+                            <th>Rol del Investigador</th>
+                            <th>Qué aporta de forma distintiva</th>
+                            <th>Cuidado metodológico clave</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Técnica"><strong>Observación Participante</strong></td>
+                            <td data-label="Rol del Investigador">Observador implicado en el entorno</td>
+                            <td data-label="Qué aporta de forma distintiva">Accede a lo que las personas <em>hacen</em>
+                                en situaciones reales</td>
+                            <td data-label="Cuidado metodológico clave">Distinguir entre registro descriptivo y juicio
+                                interpretativo</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Técnica"><strong>Entrevista en Profundidad</strong></td>
+                            <td data-label="Rol del Investigador">Facilitador de la escucha y el diálogo</td>
+                            <td data-label="Qué aporta de forma distintiva">Profundiza en significados, motivaciones y
+                                experiencias individuales</td>
+                            <td data-label="Cuidado metodológico clave">Evitar preguntas inducidas o respuestas
+                                socialmente esperadas</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Técnica"><strong>Grupo Focal</strong></td>
+                            <td data-label="Rol del Investigador">Moderador de la interacción grupal</td>
+                            <td data-label="Qué aporta de forma distintiva">Revela normas sociales, acuerdos y debates
+                                entre pares</td>
+                            <td data-label="Cuidado metodológico clave">Evitar que una sola voz monopolice o condicione
+                                al grupo</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Técnica"><strong>Taller / Mapeo Social (IAP)</strong></td>
+                            <td data-label="Rol del Investigador">Co-facilitador de procesos colectivos</td>
+                            <td data-label="Qué aporta de forma distintiva">Facilita diagnóstico conjunto, memoria y
+                                representación espacial</td>
+                            <td data-label="Cuidado metodológico clave">Garantizar participación equitativa y registro
+                                fiel de acuerdos</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Técnica"><strong>Revisión Documental</strong></td>
+                            <td data-label="Rol del Investigador">Analista de fuentes existentes</td>
+                            <td data-label="Qué aporta de forma distintiva">Aporta antecedentes, normativas o evidencias
+                                históricas y contextuales</td>
+                            <td data-label="Cuidado metodológico clave">Verificar autenticidad, autoría y propósito
+                                original del documento</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <svg class="torn-edge torn-bottom" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true">
+            <path
+                d="M0,18 L75,7 L155,24 L240,9 L325,22 L415,8 L505,25 L595,10 L685,23 L780,8 L875,24 L970,10 L1065,22 L1160,8 L1255,24 L1350,11 L1440,20 L1440,36 L0,36 Z">
+            </path>
+        </svg>
+    </section>
+
+    <!-- Recursos Recomendados -->
+    <section id="recursos" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">03 &bull; BIBLIOGRAFÍA Y MATERIAL</span>
+                <h2>LIBROS, ARTÍCULOS Y VIDEOS</h2>
+                <p>Sugerencias para profundizar en el diseño cualitativo, sus autores y su aplicación práctica.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="libro">Libros</button>
+                <button class="filter-btn" data-filter="articulo">Artículos</button>
+                <button class="filter-btn" data-filter="video">Videos</button>
+            </div>
+
+            <div class="resources-grid" id="resources-grid">
+                <div class="resource-card" data-category="libro">
+                    <div>
+                        <span class="res-tag">LIBRO</span>
+                        <h3>Introducción a los métodos cualitativos de investigación</h3>
+                        <p class="res-meta">S. J. Taylor &amp; R. Bogdan</p>
+                        <p class="res-desc">Orientación práctica sobre observación participante, registro de campo y
+                            entrevistas en profundidad.</p>
+                    </div>
+                    <a href="https://scholar.google.com/scholar?q=Taylor+Bogdan+Introduccion+a+los+metodos+cualitativos"
+                        target="_blank" rel="noopener" class="res-link">Ver en Google Scholar &rarr;</a>
+                </div>
+
+                <div class="resource-card" data-category="libro">
+                    <div>
+                        <span class="res-tag">LIBRO</span>
+                        <h3>Los argonautas del Pacífico Occidental</h3>
+                        <p class="res-meta">Bronislaw Malinowski (1922)</p>
+                        <p class="res-desc">Obra clave sobre inmersión prolongada en el entorno real y construcción
+                            etnográfica.</p>
+                    </div>
+                    <a href="https://scholar.google.com/scholar?q=Bronislaw+Malinowski+Los+argonautas+del+Pacifico+Occidental"
+                        target="_blank" rel="noopener" class="res-link">Ver en Google Scholar &rarr;</a>
+                </div>
+
+                <div class="resource-card" data-category="libro">
+                    <div>
+                        <span class="res-tag">LIBRO</span>
+                        <h3>Metodología de la Investigación</h3>
+                        <p class="res-meta">Roberto Hernández-Sampieri &amp; Christian Mendoza</p>
+                        <p class="res-desc">Guía de apoyo para estructurar técnicas, instrumentos y criterios de calidad
+                            cualitativa.</p>
+                    </div>
+                    <a href="https://scholar.google.com/scholar?q=Hernandez+Sampieri+Metodologia+de+la+Investigacion+ruta+cualitativa"
+                        target="_blank" rel="noopener" class="res-link">Ver referencias &rarr;</a>
+                </div>
+
+                <div class="resource-card" data-category="articulo">
+                    <div>
+                        <span class="res-tag">ARTÍCULO</span>
+                        <h3>Investigación-Acción Participativa en América Latina</h3>
+                        <p class="res-meta">Orlando Fals Borda</p>
+                        <p class="res-desc">Lectura sobre participación comunitaria, mapeo social y construcción
+                            colectiva del saber.</p>
+                    </div>
+                    <a href="https://dialnet.unirioja.es/buscar/documentos?querysDismax.DOCUMENTAL_TODO=Orlando+Fals+Borda+investigacion+accion+participativa"
+                        target="_blank" rel="noopener" class="res-link">Buscar en Dialnet &rarr;</a>
+                </div>
+
+                <div class="resource-card" data-category="articulo">
+                    <div>
+                        <span class="res-tag">ARTÍCULO</span>
+                        <h3>El grupo focal como técnica de investigación cualitativa</h3>
+                        <p class="res-meta">A. Hamui-Sutton &amp; M. Varela-Ruiz</p>
+                        <p class="res-desc">Criterios para moderar grupos focales, conducir el diálogo y analizar
+                            consensos o debates.</p>
+                    </div>
+                    <a href="https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S2007-50572013000100009"
+                        target="_blank" rel="noopener" class="res-link">Leer en SciELO &rarr;</a>
+                </div>
+
+                <div class="resource-card" data-category="video">
+                    <div>
+                        <span class="res-tag">VIDEO</span>
+                        <h3>Técnicas de Recolección de Datos Cualitativos</h3>
+                        <p class="res-meta">Material Audiovisual</p>
+                        <p class="res-desc">Repaso visual de las técnicas cualitativas y cómo aplicarlas según el
+                            propósito de estudio.</p>
+                    </div>
+                    <a href="https://www.youtube.com/results?search_query=tecnicas+de+recoleccion+de+datos+cualitativos+entrevista+observacion"
+                        target="_blank" rel="noopener" class="res-link">Buscar en YouTube &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Asesoría Académica estilo Flyer -->
+    <section id="asesoria" class="section pt-0">
+        <div class="container">
+            <div class="flyer-cta">
+                <div class="flyer-cta-copy">
+                    <span class="flyer-stamp">ASESORÍA ACADÉMICA</span>
+                    <h2>¿NECESITAS APOYO CON TU INVESTIGACIÓN?</h2>
+                    <p>Orientación en selección de técnicas cualitativas, diseño de guiones y organización de
+                        información.</p>
+                </div>
+                <button class="btn-light" id="btn-open-consult">SOLICITAR ASESORÍA</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p><strong>INVESTIGACIÓN CUALITATIVA</strong> &bull; Técnicas de Recolección de Información</p>
+            <span>Espacio abierto para futuros apartados sobre paradigmas, métodos y rigor científico.</span>
+        </div>
+    </footer>
+
+    <!-- Modal Interactivo de Precursores -->
+    <div class="modal-backdrop" id="author-modal" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-author-name">
+            <div class="modal-handle"></div>
+            <button class="modal-close" id="modal-close" aria-label="Cerrar ventana">&times;</button>
+            <div class="modal-head">
+                <div class="modal-monogram" id="modal-avatar">BM</div>
+                <div>
+                    <span class="modal-period" id="modal-period">Año / Época</span>
+                    <h3 id="modal-author-name">Precursor</h3>
+                    <p class="modal-sub" id="modal-technique">Técnica</p>
+                </div>
+            </div>
+            <div class="modal-content">
+                <div class="modal-item">
+                    <h4>Cómo y dónde lo aplicó</h4>
+                    <p id="modal-context"></p>
+                </div>
+                <div class="modal-item">
+                    <h4>Obra o aporte central</h4>
+                    <p id="modal-work"></p>
+                </div>
+                <div class="modal-item modal-note">
+                    <h4>Dónde se usa</h4>
+                    <p id="modal-usage"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Asesoría -->
+    <div class="modal-backdrop" id="consult-modal" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true">
+            <div class="modal-handle"></div>
+            <button class="modal-close" id="consult-close" aria-label="Cerrar ventana">&times;</button>
+            <div class="modal-head">
+                <div class="modal-monogram">IC</div>
+                <div>
+                    <span class="modal-period">Asesoría Académica</span>
+                    <h3>Consulta Metodológica</h3>
+                    <p class="modal-sub">Cuéntanos qué técnica o tema estás trabajando</p>
+                </div>
+            </div>
+            <form id="consult-form" class="consult-form">
+                <label>
+                    Nombre
+                    <input type="text" required placeholder="Tu nombre">
+                </label>
+                <label>
+                    Técnica o tema
+                    <select required>
+                        <option value="">Selecciona una opción...</option>
+                        <option>Observación Participante</option>
+                        <option>Entrevista en Profundidad</option>
+                        <option>Grupo Focal (Focus Group)</option>
+                        <option>Historia de Vida / Métodos Biográficos</option>
+                        <option>Encuesta por Cuestionario</option>
+                        <option>Investigación-Acción Participativa (IAP)</option>
+                    </select>
+                </label>
+                <label>
+                    Mensaje
+                    <textarea rows="3" required placeholder="Describe brevemente tu consulta o tema..."></textarea>
+                </label>
+                <button type="submit" class="btn-primary full-width">ENVIAR CONSULTA</button>
+                <p id="consult-feedback" class="feedback-msg"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
