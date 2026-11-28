@@ -217,19 +217,21 @@ const tecnicasData = [
 const menuToggle = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
 
-menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("open");
-    menuToggle.classList.toggle("active", isOpen);
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
-
-navLinks.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => {
-        navLinks.classList.remove("open");
-        menuToggle.classList.remove("active");
-        menuToggle.setAttribute("aria-expanded", "false");
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("open");
+        menuToggle.classList.toggle("active", isOpen);
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
-});
+
+    navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("open");
+            menuToggle.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
 
 // Pestañas y Visor de Técnicas
 const tabsBar = document.getElementById("tabs-bar");
@@ -238,8 +240,11 @@ const authorModal = document.getElementById("author-modal");
 const modalClose = document.getElementById("modal-close");
 
 function initTabs() {
+    if (!tabsBar || !viewer) return;
+
     tecnicasData.forEach((tech, index) => {
         const btn = document.createElement("button");
+        btn.type = "button";
         btn.className = `tab-btn ${index === 0 ? "active" : ""}`;
         btn.textContent = `${index + 1}. ${tech.titulo.split("(")[0].trim()}`;
         btn.addEventListener("click", () => {
@@ -305,12 +310,15 @@ function renderTechnique(tech) {
             const tId = card.getAttribute("data-tech-id");
             const aIdx = Number(card.getAttribute("data-author-idx"));
             const selectedTech = tecnicasData.find(t => t.id === tId);
-            openAuthorModal(selectedTech.precursores[aIdx], selectedTech.titulo);
+            if (selectedTech && selectedTech.precursores[aIdx]) {
+                openAuthorModal(selectedTech.precursores[aIdx], selectedTech.titulo);
+            }
         });
     });
 }
 
 function openAuthorModal(author, techTitle) {
+    if (!authorModal) return;
     document.getElementById("modal-avatar").textContent = author.iniciales;
     document.getElementById("modal-period").textContent = author.periodo;
     document.getElementById("modal-author-name").textContent = author.nombre;
@@ -325,15 +333,20 @@ function openAuthorModal(author, techTitle) {
 }
 
 function closeAuthorModal() {
+    if (!authorModal) return;
     authorModal.classList.remove("open");
     authorModal.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";
 }
 
-modalClose.addEventListener("click", closeAuthorModal);
-authorModal.addEventListener("click", e => {
-    if (e.target === authorModal) closeAuthorModal();
-});
+if (modalClose) {
+    modalClose.addEventListener("click", closeAuthorModal);
+}
+if (authorModal) {
+    authorModal.addEventListener("click", e => {
+        if (e.target === authorModal) closeAuthorModal();
+    });
+}
 
 // Filtro de fuentes
 document.querySelectorAll(".filter-btn").forEach(btn => {
@@ -349,54 +362,98 @@ document.querySelectorAll(".filter-btn").forEach(btn => {
     });
 });
 
-// Foro de Diálogo Crítico
+// Sección 05: Foro de Diálogo Crítico
 const initialComments = [
     {
         author: "Síntesis Metodológica",
         topic: "Criterios Manual UPEL",
-        text: "Bajo el Manual UPEL (2016 / 2025), estas seis técnicas se articulan dentro de la Investigación de Campo cualitativa/interpretativa según el diseño: etnografía, fenomenología, IAP o estudio de caso."
+        text: "Según el Manual UPEL (2016 / 2025), estas seis técnicas se articulan dentro de la Investigación de Campo cualitativa o interpretativa según el diseño: etnografía, fenomenología, IAP o estudio de caso."
     },
     {
         author: "Nota sobre Relatos",
         topic: "6. Testimonios Focalizados",
-        text: "El testimonio focalizado delimita el relato a un evento, vivencia comunitaria o hito institucional concreto, a diferencia de una historia de vida completa."
+        text: "El testimonio focalizado delimita el relato a un evento, vivencia comunitaria o hito institucional concreto, sin abarcar la totalidad de la historia de vida."
     }
 ];
 
 const commentsFeed = document.getElementById("comments-feed");
 const commentForm = document.getElementById("comment-form");
 
+function escapeHTML(str) {
+    const div = document.createElement("div");
+    div.textContent = str;
+    return div.innerHTML;
+}
+
 function renderComments(list) {
+    if (!commentsFeed) return;
     commentsFeed.innerHTML = list
         .map(
             item => `
       <div class="comment-item">
         <div class="comment-top">
-          <strong>${item.author}</strong>
-          <span class="comment-badge">${item.topic}</span>
+          <strong>${escapeHTML(item.author)}</strong>
+          <span class="comment-badge">${escapeHTML(item.topic)}</span>
         </div>
-        <p>${item.text}</p>
+        <p>${escapeHTML(item.text)}</p>
       </div>
     `
         )
         .join("");
 }
 
-const storedComments = JSON.parse(localStorage.getItem("blog_cualitativo_upel_comentarios") || "null");
-const activeComments = storedComments || initialComments;
+function loadComments() {
+    try {
+        const raw = localStorage.getItem("blog_cualitativo_upel_comentarios");
+        const parsed = raw ? JSON.parse(raw) : null;
+        return Array.isArray(parsed) && parsed.length > 0 ? parsed : [...initialComments];
+    } catch (err) {
+        return [...initialComments];
+    }
+}
+
+const activeComments = loadComments();
 renderComments(activeComments);
 
-commentForm.addEventListener("submit", e => {
-    e.preventDefault();
-    const author = document.getElementById("comment-author").value.trim();
-    const topic = document.getElementById("comment-topic").value;
-    const text = document.getElementById("comment-text").value.trim();
-    if (!author || !text) return;
+if (commentForm) {
+    let feedbackEl = commentForm.querySelector(".comment-feedback");
+    if (!feedbackEl) {
+        feedbackEl = document.createElement("p");
+        feedbackEl.className = "comment-feedback";
+        feedbackEl.setAttribute("aria-live", "polite");
+        commentForm.appendChild(feedbackEl);
+    }
 
-    activeComments.unshift({ author, topic, text });
-    localStorage.setItem("blog_cualitativo_upel_comentarios", JSON.stringify(activeComments));
-    renderComments(activeComments);
-    commentForm.reset();
-});
+    commentForm.addEventListener("submit", e => {
+        e.preventDefault();
+        const authorInput = document.getElementById("comment-author");
+        const topicSelect = document.getElementById("comment-topic");
+        const textInput = document.getElementById("comment-text");
+
+        const author = authorInput ? authorInput.value.trim() : "";
+        const topic = topicSelect ? topicSelect.value : "Criterios Manual UPEL";
+        const text = textInput ? textInput.value.trim() : "";
+
+        if (!author || !text) {
+            feedbackEl.textContent = "Completa tu nombre y tu comentario antes de publicar.";
+            return;
+        }
+
+        activeComments.unshift({ author, topic, text });
+        try {
+            localStorage.setItem("blog_cualitativo_upel_comentarios", JSON.stringify(activeComments));
+        } catch (err) {
+            // Continúa mostrando el comentario aunque localStorage esté restringido
+        }
+
+        renderComments(activeComments);
+        commentForm.reset();
+        feedbackEl.textContent = "Comentario publicado correctamente.";
+
+        setTimeout(() => {
+            feedbackEl.textContent = "";
+        }, 2500);
+    });
+}
 
 initTabs();
