@@ -49,7 +49,7 @@ const tecnicasData = [
             "Orienta la comprensión de perspectivas, experiencias y significados internos."
         ],
         aplicabilidad:
-            "Ideal para comprender en profundidad experiencias, trayectorias de vida, vivencias subjetivas y significados internos. Según el Manual UPEL (2016 / 2025), se privilegia en Estudios Etnográficos y Estudios Fenomenológicos.",
+            "Ideal para comprender en profundidad experiencias, trayectorias de vida, vivencias subjetivas y significados internos. Según el Manual UPEL (2025), se privilegia en Estudios Etnográficos y Estudios Fenomenológicos.",
         precursores: [
             {
                 iniciales: "HB",
@@ -187,7 +187,7 @@ const tecnicasData = [
             "No abarca la totalidad de la historia de vida, sino un hito o vivencia específica."
         ],
         aplicabilidad:
-            "Muy útil para documentar vivencias comunitarias, hitos institucionales o experiencias en un período concreto. De acuerdo con el Manual UPEL (2016 / 2025), se privilegia en Estudios Fenomenológicos y relatos temáticos.",
+            "Muy útil para documentar vivencias comunitarias, hitos institucionales o experiencias en un período concreto. De acuerdo con el Manual UPEL (2025), se privilegia en Estudios Fenomenológicos y relatos temáticos.",
         precursores: [
             {
                 iniciales: "TZ",
@@ -367,7 +367,7 @@ const initialComments = [
     {
         author: "Síntesis Metodológica",
         topic: "Criterios Manual UPEL",
-        text: "Según el Manual UPEL (2016 / 2025), estas seis técnicas se articulan dentro de la Investigación de Campo cualitativa o interpretativa según el diseño: etnografía, fenomenología, IAP o estudio de caso."
+        text: "Según el Manual UPEL (2025), estas seis técnicas se articulan dentro de la Investigación de Campo cualitativa o interpretativa según el diseño: etnografía, fenomenología, IAP o estudio de caso."
     },
     {
         author: "Nota sobre Relatos",
